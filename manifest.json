@@ -1,0 +1,485 @@
+{
+  "packs": {
+    "de": {
+      "version": 202611290559,
+      "url": "content-de-202611290559.db.gz",
+      "sha256": "eb7d02dc9c6a371aa9d8e7abb3591a484cf8c763c528095b40a6c2e3fc46be76",
+      "size": 11872895,
+      "schema": 2,
+      "identity": "71468d73993d16f27c8cd0f63fef866f",
+      "notes": ""
+    },
+    "fr": {
+      "version": 202611290557,
+      "url": "content-fr-202611290557.db.gz",
+      "sha256": "4eec8bbcebce347b0932a8c0f5c2d824b16d481afcfe6d2e1e1b53d5087bb2b5",
+      "size": 13192756,
+      "schema": 2,
+      "identity": "71468d73993d16f27c8cd0f63fef866f",
+      "notes": ""
+    },
+    "ru": {
+      "version": 202612011206,
+      "url": "content-ru-202612011206.db.gz",
+      "sha256": "b12d56395f7c229cb3540b0f0f65b133cc39b5a80e759b76385cb6bf855129be",
+      "size": 16298671,
+      "dbSize": 46354432,
+      "schema": 2,
+      "identity": "71468d73993d16f27c8cd0f63fef866f",
+      "notes": "Russian keyboard layout for the app"
+    }
+  },
+  "app": {
+    "versionCode": 29,
+    "versionName": "0.15.0",
+    "url": "lingua-0.15.0.apk",
+    "sha256": "3b8b30f8d1bd320993ca9575a6c996974aa90020d30a925019fbf912e0e8cd34",
+    "size": 66394447,
+    "notes": "Flashcards split into three decks: words, sentences and your mistakes.",
+    "minSdk": 26
+  },
+  "languages": {
+    "ru": {
+      "code": "ru",
+      "name": "Russian",
+      "nativeName": "Русский",
+      "localeTag": "ru-RU",
+      "genders": [
+        "m",
+        "f",
+        "n"
+      ],
+      "genderLabels": {
+        "m": "masculine",
+        "f": "feminine",
+        "n": "neuter"
+      },
+      "genderMarks": {
+        "m": "m.",
+        "f": "f.",
+        "n": "n."
+      },
+      "genderBefore": false,
+      "genderCards": false,
+      "hello": "Привет!",
+      "tutorName": "Masha",
+      "tutorBio": "a friendly Russian woman in her thirties who lives in Saint Petersburg",
+      "notUnderstood": "Я не понимаю. Можешь сказать проще?",
+      "howDoYouSay": "Как сказать «%s»?",
+      "meantInEnglish": "(По-английски: %s)",
+      "reminderTitle": "Time for Russian",
+      "reminderLines": [
+        "Повторение — мать учения. A few minutes keep the streak going.",
+        "Твой русский ждёт! Time for today's Russian.",
+        "Your cards and Masha are waiting."
+      ],
+      "tutorExamples": [
+        "Write Russian in Cyrillic, with ё where it belongs. Stress marks are never needed; a learner who types in Latin letters (privet) or leaves out ё is not making a mistake: kind \"accents\", with `corrected` in Cyrillic.",
+        "Example. Learner: \"Вчера я ходил в магазин и купил яблоко.\" Output:",
+        "{\"reply\": \"Отлично! А что ещё ты купил?\", \"translation\": \"Great! And what else did you buy?\", \"correction\": {\"kind\": \"none\", \"corrected\": \"\", \"natural\": \"\", \"explanation\": \"\"}, \"goal_reached\": false}",
+        "Example. Learner: \"Я есть 30 лет.\" Output:",
+        "{\"reply\": \"Тридцать лет? Мне тоже! А кем ты работаешь?\", \"translation\": \"Thirty? Me too! And what do you do for a living?\", \"correction\": {\"kind\": \"mistake\", \"corrected\": \"Мне 30 лет.\", \"natural\": \"Мне тридцать лет.\", \"explanation\": \"Age uses the dative and no verb: «мне 30 лет» (to me 30 years).\"}, \"goal_reached\": false}"
+      ],
+      "lookupReplace": [
+        [
+          "́",
+          ""
+        ],
+        [
+          "̀",
+          ""
+        ],
+        [
+          "ё",
+          "е"
+        ],
+        [
+          "Ё",
+          "Е"
+        ]
+      ],
+      "keyboardFold": [
+        [
+          "щ",
+          "shch"
+        ],
+        [
+          "ж",
+          "zh"
+        ],
+        [
+          "х",
+          "kh"
+        ],
+        [
+          "ц",
+          "ts"
+        ],
+        [
+          "ч",
+          "ch"
+        ],
+        [
+          "ш",
+          "sh"
+        ],
+        [
+          "ю",
+          "yu"
+        ],
+        [
+          "я",
+          "ya"
+        ],
+        [
+          "ъ",
+          ""
+        ],
+        [
+          "ь",
+          ""
+        ],
+        [
+          "а",
+          "a"
+        ],
+        [
+          "б",
+          "b"
+        ],
+        [
+          "в",
+          "v"
+        ],
+        [
+          "г",
+          "g"
+        ],
+        [
+          "д",
+          "d"
+        ],
+        [
+          "е",
+          "e"
+        ],
+        [
+          "з",
+          "z"
+        ],
+        [
+          "и",
+          "i"
+        ],
+        [
+          "к",
+          "k"
+        ],
+        [
+          "л",
+          "l"
+        ],
+        [
+          "м",
+          "m"
+        ],
+        [
+          "н",
+          "n"
+        ],
+        [
+          "о",
+          "o"
+        ],
+        [
+          "п",
+          "p"
+        ],
+        [
+          "р",
+          "r"
+        ],
+        [
+          "с",
+          "s"
+        ],
+        [
+          "т",
+          "t"
+        ],
+        [
+          "у",
+          "u"
+        ],
+        [
+          "ф",
+          "f"
+        ],
+        [
+          "ы",
+          "y"
+        ],
+        [
+          "э",
+          "e"
+        ]
+      ],
+      "formTags": {
+        "*": {
+          "nom": "nominative",
+          "gen": "genitive",
+          "dat": "dative",
+          "acc": "accusative",
+          "ins": "instrumental",
+          "prep": "prepositional",
+          "sg": "singular",
+          "pl": "plural",
+          "m": "masculine",
+          "f": "feminine",
+          "n": "neuter",
+          "short": "short form",
+          "comp": "comparative",
+          "sup": "superlative"
+        },
+        "verb": {
+          "pres": "present",
+          "past": "past",
+          "fut": "future",
+          "imp": "imperative",
+          "inf": "infinitive",
+          "1s": "я",
+          "2s": "ты",
+          "3s": "он/она",
+          "1p": "мы",
+          "2p": "вы",
+          "3p": "они",
+          "m": "он",
+          "f": "она",
+          "n": "оно",
+          "pl": "они",
+          "sg": "ты"
+        }
+      },
+      "conjugation": [
+        {
+          "label": "present",
+          "tag": "pres",
+          "level": 1,
+          "persons": {
+            "1s": "я",
+            "2s": "ты",
+            "3s": "он/она",
+            "1p": "мы",
+            "2p": "вы",
+            "3p": "они"
+          }
+        },
+        {
+          "label": "past",
+          "tag": "past",
+          "level": 1,
+          "persons": {
+            "m": "он",
+            "f": "она",
+            "pl": "они"
+          }
+        },
+        {
+          "label": "future",
+          "tag": "fut",
+          "level": 2,
+          "persons": {
+            "1s": "я",
+            "2s": "ты",
+            "3s": "он/она",
+            "1p": "мы",
+            "2p": "вы",
+            "3p": "они"
+          }
+        }
+      ],
+      "sounds": [
+        {
+          "week": 1,
+          "title": "Letters that look English but aren't",
+          "explain": "Some Cyrillic letters look like Latin ones but say something else: **В** is v, **Н** is n, **Р** is r, **С** is s, **У** is oo, **Х** is a rough h (as in Scottish \"loch\"). Only **А, К, М, О, Т, Е** are close to what they look like.",
+          "pairs": [
+            [
+              "вот",
+              "кот"
+            ],
+            [
+              "нос",
+              "рос"
+            ],
+            [
+              "сок",
+              "сук"
+            ]
+          ],
+          "say": [
+            "кот",
+            "нос",
+            "вот",
+            "сок",
+            "мама",
+            "Это ресторан."
+          ]
+        },
+        {
+          "week": 1,
+          "title": "Stress and the unstressed о",
+          "explain": "Every word has one stressed syllable, and it can be anywhere. An **о** that isn't stressed sounds like **а**: молоко is said \"malakó\", хорошо́ \"kharashó\". Dictionaries mark the stress (´); normal text doesn't, so learn it with each word.",
+          "pairs": [
+            [
+              "му́ка",
+              "мука́"
+            ],
+            [
+              "за́мок",
+              "замо́к"
+            ],
+            [
+              "пла́чу",
+              "плачу́"
+            ]
+          ],
+          "say": [
+            "молоко́",
+            "хорошо́",
+            "спаси́бо",
+            "окно́",
+            "Москва́",
+            "Хорошо́, спаси́бо!"
+          ]
+        },
+        {
+          "week": 2,
+          "title": "ы and и",
+          "explain": "**и** is the English \"ee\". **ы** has no English equivalent: say \"ee\" with your tongue pulled back, as if you were about to say \"oo\" without rounding your lips. The difference changes words: был (was) and бил (beat).",
+          "pairs": [
+            [
+              "был",
+              "бил"
+            ],
+            [
+              "мыло",
+              "мило"
+            ],
+            [
+              "выть",
+              "вить"
+            ],
+            [
+              "мыла",
+              "мила"
+            ]
+          ],
+          "say": [
+            "ты",
+            "мы",
+            "вы",
+            "сыр",
+            "рыба",
+            "Мы были дома."
+          ]
+        },
+        {
+          "week": 2,
+          "title": "Hard and soft consonants",
+          "explain": "Most consonants come in two versions. Before **е, ё, и, ю, я** and before **ь** they are soft: the middle of your tongue rises, as for a quick \"y\". Before **а, о, у, ы, э** and at a hard ending they are hard. мат and мать differ only by the soft т.",
+          "pairs": [
+            [
+              "мат",
+              "мать"
+            ],
+            [
+              "брат",
+              "брать"
+            ],
+            [
+              "был",
+              "быль"
+            ],
+            [
+              "лук",
+              "люк"
+            ]
+          ],
+          "say": [
+            "мать",
+            "день",
+            "люди",
+            "тётя",
+            "Мне нравится осень."
+          ]
+        },
+        {
+          "week": 3,
+          "title": "ш, щ, ж and ч",
+          "explain": "**ш** is a hard \"sh\", with the tongue pulled back. **щ** is a long, soft \"shsh\". **ж** is the s in \"pleasure\", hard. **ч** is a soft \"ch\" as in \"cheese\".",
+          "pairs": [
+            [
+              "шить",
+              "щит"
+            ],
+            [
+              "ваш",
+              "вещь"
+            ],
+            [
+              "жар",
+              "шар"
+            ]
+          ],
+          "say": [
+            "шапка",
+            "щи",
+            "жена",
+            "чай",
+            "хорошо",
+            "Что это? Это чай."
+          ]
+        },
+        {
+          "week": 3,
+          "title": "The rolled р",
+          "explain": "**р** is a tapped or rolled r at the front of the mouth, like the tt in American \"butter\" said fast. Soft **рь** is the same with the tongue raised, as in **река**.",
+          "pairs": [
+            [
+              "рад",
+              "лад"
+            ],
+            [
+              "брат",
+              "блат"
+            ]
+          ],
+          "say": [
+            "рука",
+            "спорт",
+            "Россия",
+            "река",
+            "Три брата играют во дворе."
+          ]
+        }
+      ],
+      "resources": [],
+      "keyboard": [
+        "йцукенгшщзхъ",
+        "фывапролджэ",
+        "ячсмитьбюё"
+      ]
+    }
+  },
+  "config": {
+    "notice": {
+      "id": "decks",
+      "title": "Flashcards, split up",
+      "text": "Update the app (0.15.0): word flashcards are now just words, short phrases and verb forms. Your mistakes have their own deck under \"Your mistakes\" on Home, and whole sentences (dictation, long phrases) have their own \"Sentences\" deck."
+    },
+    "values": {
+      "dictationPerDay": 5
+    }
+  }
+}
